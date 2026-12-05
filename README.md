@@ -1,5 +1,5 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f066a9fd-f8d5-4108-826c-23c444f883ac" />
-RAM Cleaner
+<img width="565" height="817" alt="{373ED6F9-A6AD-431E-8A14-296F11B47A6A}" src="https://github.com/user-attachments/assets/a1b9697d-532b-4aaf-b718-820a5be32e7a" />
+
 
 RAM Cleaner is a Windows utility designed to monitor, manage, and free up system memory. It provides manual memory cleaning, physical and virtual memory monitoring, and configurable automatic cleaning.
 
