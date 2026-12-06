@@ -8,9 +8,8 @@ One small `.exe`, no installer, no dependencies, no telemetry.
 > \*\*Status: beta.\*\* Verify it on your own machine before relying on it, and save your work before the first run.
 > <!-- Update after testing, for example: "Tested on Windows 11 x64, 32 GB RAM, NVIDIA RTX 3060." -->
 
-<!-- Add screenshots here: docs/home.png, docs/graph.png, docs/watch.png, docs/log.png, docs/settings.png -->
+<img width="593" height="827" alt="{A4742E74-48E9-436D-B961-0CE7AD31980C}" src="https://github.com/user-attachments/assets/8c2d0e19-9ec7-43ff-98eb-7b9f0ab436f7" />
 
-\---
 
 ## What it does
 
@@ -55,6 +54,9 @@ Save a selection once, then toggle Game Mode with one button: the saved programs
 
 ### Monitoring
 
+<img width="600" height="831" alt="{E0D1D42E-02BE-4AE4-995A-DDF2C8FADA37}" src="https://github.com/user-attachments/assets/4a8c4d73-840a-454c-a316-73eead879980" />
+
+
 * Physical and virtual memory gauges.
 * CPU and GPU load and temperature on the main screen.
 * Memory graph for the last hour with markers for cleanups.
@@ -80,6 +82,9 @@ It cannot see a low FPS caused by the game or the GPU itself.
 The last 300 events (cleanups and freezes) with filters. Stored locally in `%APPDATA%\\RamCleaner.log`.
 
 ### Look and feel
+
+<img width="600" height="829" alt="{73DF9070-7815-4DD4-8664-2E77F008EA70}" src="https://github.com/user-attachments/assets/d28e4fae-06fc-48ee-9566-6a2a91d1c537" />
+
 
 Russian, Ukrainian and English interface. Four color themes (Cyberpunk, Matrix, Sunset, Light), three shape styles, optional sound after a cleanup, HiDPI aware.
 
